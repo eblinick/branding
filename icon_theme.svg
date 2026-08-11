@@ -1,0 +1,6 @@
+<svg viewBox="0 0 64 64" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Theme comparison icon">
+  <rect width="64" height="64" rx="14" fill="#16233F"/>
+  <rect x="16" y="34" width="8" height="18" rx="2" fill="#A9B4C4"/>
+  <rect x="28" y="24" width="8" height="28" rx="2" fill="#2FA8A0"/>
+  <rect x="40" y="16" width="8" height="36" rx="2" fill="#FF7A59"/>
+</svg>

@@ -1,0 +1,90 @@
+<svg width="680" height="550" viewBox="0 0 680 550" xmlns="http://www.w3.org/2000/svg" role="img">
+<title>A cartoon figure working out by lifting a laptop overhead in a gym called Cowork Gym</title>
+<desc>Illustration of a muscular cartoon person in a gym lifting a laptop showing the Claude Cowork logo overhead like a barbell, sweating with effort, next to a wall poster labeled growth mindset, a clipboard checklist of tasks framed as workout reps, a cold brew coffee cup, and a speech bubble saying one more commit. Caption reads Working Out with Claude Cowork.</desc>
+
+<rect x="0" y="0" width="680" height="380" fill="#EAF1F3"/>
+<rect x="0" y="380" width="680" height="170" fill="#D9DEE3"/>
+<rect x="0" y="430" width="680" height="10" fill="#C7CDD6"/>
+<rect x="0" y="460" width="680" height="6" fill="#C7CDD6"/>
+
+<rect x="190" y="20" width="300" height="50" rx="10" fill="#16233F"/>
+<text x="340" y="52" text-anchor="middle" fill="#FFFFFF" font-size="19" font-weight="700" letter-spacing="1">COWORK GYM</text>
+<text x="340" y="88" text-anchor="middle" fill="#FF7A59" font-size="13" font-weight="700">reps. commits. repeat.</text>
+
+<rect x="50" y="110" width="130" height="120" rx="6" fill="#FFFFFF" stroke="#A9B4C4" stroke-width="1"/>
+<rect x="68" y="195" width="14" height="20" fill="#A9B4C4"/>
+<rect x="88" y="180" width="14" height="35" fill="#2FA8A0"/>
+<rect x="108" y="165" width="14" height="50" fill="#2FA8A0"/>
+<rect x="128" y="150" width="14" height="65" fill="#FF7A59"/>
+<rect x="148" y="135" width="14" height="80" fill="#FF7A59"/>
+<text x="115" y="222" text-anchor="middle" fill="#16233F" font-size="11" font-weight="700">GROWTH MINDSET</text>
+
+<rect x="565" y="160" width="40" height="50" rx="4" fill="#FFFFFF" stroke="#16233F" stroke-width="1.5"/>
+<rect x="568" y="172" width="34" height="36" rx="2" fill="#6F4632"/>
+<path d="M605 170 C 620 170 620 195 605 195" fill="none" stroke="#16233F" stroke-width="2.5"/>
+<path d="M572 155 C 568 148 576 144 572 137" fill="none" stroke="#A9B4C4" stroke-width="2" stroke-linecap="round"/>
+<path d="M588 155 C 584 148 592 144 588 137" fill="none" stroke="#A9B4C4" stroke-width="2" stroke-linecap="round"/>
+<text x="585" y="228" text-anchor="middle" fill="#16233F" font-size="11" font-weight="700">COLD BREW</text>
+
+<rect x="65" y="300" width="115" height="150" rx="6" fill="#FFFFFF" stroke="#16233F" stroke-width="1.5"/>
+<rect x="98" y="292" width="49" height="16" rx="4" fill="#A9B4C4"/>
+<text x="122" y="322" text-anchor="middle" fill="#16233F" font-size="12" font-weight="700">TODAY'S REPS</text>
+
+<rect x="78" y="335" width="13" height="13" rx="2" fill="#2FA8A0"/>
+<path d="M80 341 L83 345 L89 337" fill="none" stroke="#FFFFFF" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="98" y="346" fill="#333333" font-size="11">12x Standups</text>
+
+<rect x="78" y="358" width="13" height="13" rx="2" fill="#2FA8A0"/>
+<path d="M80 364 L83 368 L89 360" fill="none" stroke="#FFFFFF" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="98" y="369" fill="#333333" font-size="11">8x Slack pings</text>
+
+<rect x="78" y="381" width="13" height="13" rx="2" fill="#2FA8A0"/>
+<path d="M80 387 L83 391 L89 383" fill="none" stroke="#FFFFFF" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="98" y="392" fill="#333333" font-size="11">5x Deploys</text>
+
+<rect x="78" y="404" width="13" height="13" rx="2" fill="#FFFFFF" stroke="#FF7A59" stroke-width="1.5"/>
+<text x="98" y="415" fill="#333333" font-size="11">1x Lunch (skipped)</text>
+
+<ellipse cx="356" cy="432" rx="17" ry="8" fill="#16233F"/>
+<ellipse cx="406" cy="432" rx="17" ry="8" fill="#16233F"/>
+<rect x="345" y="360" width="22" height="72" rx="10" fill="#F0997B"/>
+<rect x="395" y="360" width="22" height="72" rx="10" fill="#F0997B"/>
+<rect x="335" y="325" width="95" height="55" rx="12" fill="#16233F"/>
+
+<rect x="342" y="248" width="80" height="88" rx="16" fill="#2FA8A0"/>
+
+<path d="M350 262 C 322 235 328 185 362 152" fill="none" stroke="#F0997B" stroke-width="18" stroke-linecap="round"/>
+<path d="M414 262 C 442 235 436 185 402 152" fill="none" stroke="#F0997B" stroke-width="18" stroke-linecap="round"/>
+<circle cx="330" cy="205" r="13" fill="#E8875F"/>
+<circle cx="434" cy="205" r="13" fill="#E8875F"/>
+
+<rect x="347" y="140" width="70" height="14" rx="3" fill="#A9B4C4"/>
+<rect x="347" y="94" width="70" height="48" rx="4" fill="#16233F" stroke="#0F1729" stroke-width="1"/>
+<path d="M382 108 L386 116 L395 117 L388 123 L390 132 L382 127 L374 132 L376 123 L369 117 L378 116 Z" fill="#FF7A59"/>
+<text x="382" y="140" text-anchor="middle" fill="#FFFFFF" font-size="10" font-weight="700">Cowork</text>
+
+<path d="M330 130 L318 122" stroke="#A9B4C4" stroke-width="2" stroke-linecap="round"/>
+<path d="M330 145 L316 143" stroke="#A9B4C4" stroke-width="2" stroke-linecap="round"/>
+<path d="M434 130 L446 122" stroke="#A9B4C4" stroke-width="2" stroke-linecap="round"/>
+<path d="M434 145 L448 143" stroke="#A9B4C4" stroke-width="2" stroke-linecap="round"/>
+
+<circle cx="362" cy="150" r="11" fill="#F0997B"/>
+<circle cx="402" cy="150" r="11" fill="#F0997B"/>
+
+<circle cx="382" cy="222" r="32" fill="#F0997B"/>
+<rect x="350" y="202" width="64" height="15" rx="7" fill="#FF7A59"/>
+<circle cx="370" cy="228" r="3" fill="#16233F"/>
+<circle cx="394" cy="228" r="3" fill="#16233F"/>
+<path d="M370 240 Q382 248 394 240" fill="none" stroke="#16233F" stroke-width="2.5" stroke-linecap="round"/>
+<path d="M416 200 C 412 208 420 212 416 220 C 412 226 406 222 408 214 C 410 208 414 204 416 200 Z" fill="#7FD3DA"/>
+<path d="M425 212 C 422 218 428 221 425 227 C 422 231 418 228 419 222 C 420 218 423 215 425 212 Z" fill="#7FD3DA"/>
+
+<rect x="440" y="128" width="155" height="62" rx="12" fill="#FFFFFF" stroke="#16233F" stroke-width="1.5"/>
+<path d="M452 188 L468 188 L446 205 Z" fill="#FFFFFF" stroke="#16233F" stroke-width="1.5"/>
+<text x="517" y="153" text-anchor="middle" fill="#16233F" font-size="14" font-weight="700">One. More.</text>
+<text x="517" y="173" text-anchor="middle" fill="#16233F" font-size="14" font-weight="700">Commit.</text>
+
+<rect x="40" y="465" width="600" height="52" rx="10" fill="#FF7A59"/>
+<text x="340" y="497" text-anchor="middle" fill="#FFFFFF" font-size="18" font-weight="700">Working Out with Claude Cowork</text>
+<text x="340" y="534" text-anchor="middle" fill="#16233F" font-size="12" font-weight="700">No spreadsheets were harmed in this workout</text>
+</svg>
